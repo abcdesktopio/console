@@ -1,7 +1,6 @@
 # console
 
-Administation console for abcdesktop. 
-Console service communicates with pyos which is the abcdesktop control plane using http protocol.
+`console`is the administation web site for abcdesktop. `console` communicates with pyos which is the abcdesktop control plane using http protocol.
 
 
 ## Prerequisites
